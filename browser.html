@@ -418,9 +418,9 @@ body{
 
       <div class="search-row">
 
-        <input type="text" id="searchInput" placeholder="请输入关键词" onkeyup="checkSuggestion()"
+        <input type="text" id="searchInput" placeholder="请输入关键词" 
 
-          onkeydown="if(event.key==='Enter'){if(suggestData)goSuggestion();else checkSuggestion()}">
+          onkeydown="if(event.key==='Enter')doSearch()">
 
         <button onclick="doSearch()" id="searchBtn">搜索</button>
 
@@ -530,65 +530,11 @@ var keywordDB = {
 
   },
 
-  '河洲路街道办': {
 
-    title: '槐花市河洲路街道办事处',
 
-    url: 'http://www.hzjd.gov.cn/',
 
-    desc: '河洲路街道办事处，负责辖区内的基层治理、民生服务、法律援助等工作。地址：槐花市河洲路88号。'
 
-  },
 
-  '梅青云': {
-
-    title: '梅青云 - 槐花理工大学2009届毕业生',
-
-    url: 'http://www.hhlg.edu.cn/xsgk/',
-
-    desc: '梅青云，槐花理工大学文学院2009届毕业生。在校期间表现优异，毕业论文指导教师为宋远老师。'
-
-  },
-
-  '宋远': {
-
-    title: '宋远 - 河洲路街道办工作人员',
-
-    url: 'http://www.hzjd.gov.cn/workers/',
-
-    desc: '宋远，槐花理工大学2008届毕业生，毕业后任职于河洲路街道办事处妇联。2011年因公殉职。'
-
-  },
-
-  '幸福家园': {
-
-    title: '幸福家园小区 - 河洲路',
-
-    url: 'http://www.xfjy.net/',
-
-    desc: '幸福家园位于槐花市河洲路，建于2005年。物业电话：0536-*******。'
-
-  },
-
-  '红江一中': {
-
-    title: '红江市第一中学',
-
-    url: 'http://www.hjyz.net/',
-
-    desc: '红江市第一中学，红江市重点中学。地址：红江市红江大道100号。'
-
-  },
-
-  '地下铁': {
-
-    title: '地下铁奶茶(河洲路店)',
-
-    url: 'http://www.dxtcha.com/',
-
-    desc: '地下铁奶茶槐花河洲路店，幸福家园对面。招牌饮品：波霸奶茶、蜂蜜芦荟。'
-
-  },
 
   '槐花论坛': {
 
@@ -610,16 +556,6 @@ var keywordDB = {
 
   },
 
-  '红一帆酱板鸭': {
-
-    title: '红一帆酱板鸭(河洲路店)',
-
-    url: 'http://www.hyf.com/',
-
-    desc: '红一帆酱板鸭，槐花市老字号。地址：河洲路幸福家园对面。'
-
-
-  },
   '河洲路街道办事处': {
     title: '河洲路街道首家家庭暴力救助庇护所正式启用 - 槐花晚报',
     url: 'hzmh.html',
@@ -641,10 +577,10 @@ var keywordDB = {
     url: 'forum_login.html',
     desc: '槐花论坛，槐花市地方综合论坛，创建于2005年。论坛涵盖求助互助、生活分享、情感天地等多个板块。'
   },
-  '吴中铁': {
-    title: '河洲区法院依法宣判吴中铁故意伤害案',
+  '吴中平': {
+    title: '河洲区法院依法宣判吴中平故意伤害案',
     url: 'news_wuzhongtie.html',
-    desc: '2011年12月20日，槐花市河洲区人民法院依法对吴中铁故意伤害案作出一审公开宣判，被告人吴中铁因故意伤害罪被判处死刑。'
+    desc: '2011年12月20日，槐花市河洲区人民法院依法对吴中平故意伤害案作出一审公开宣判，被告人吴中平因故意伤害罪被判处死刑。'
   },
   '红江市第一人民医院': {
     title: '红江市第一人民医院 - 官方网站',
