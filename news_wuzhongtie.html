@@ -212,7 +212,21 @@ function openLetter(){
       if(!isNaN(v) && v >= 0 && v <= 1) vol = v;
     }
     audio.volume = vol;
-    audio.play().catch(function(){});
+    audio.preload = 'auto';
+    audio.load();
+    // 本地文件加载失败时，切换到备用地址（国内更快）
+    audio.addEventListener('error', function(){
+      audio.src = 'http://c1.zhuanwenzi.com/1785559143842/164060/2d36d34584199945d584facce3a9af71.mp3';
+      audio.load();
+      audio.play().catch(function(){});
+    }, {once:true});
+    // 立即尝试播放，若未就绪则等就绪后播放
+    var tryPlay = function(){
+      audio.play().catch(function(){
+        setTimeout(tryPlay, 300);
+      });
+    };
+    tryPlay();
   }catch(e){}
   updBadge("29");
   var ov = document.getElementById("letterOverlay");
