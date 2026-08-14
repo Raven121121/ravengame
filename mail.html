@@ -192,7 +192,7 @@ body{
       <div id="contentArea" style="flex:1;display:flex;flex-direction:column;"></div>
     </div>
   </div>
-  <div class="status" id="statusBar"><span>收件箱: 8 封邮件</span></div>
+  <div class="status" id="statusBar"><span>收件箱: 7 封邮件</span></div>
 </div>
 
 <script>
@@ -291,7 +291,7 @@ function showFolder(folder) {
   var titleMap = {inbox:'收件箱', sent:'已发送', drafts:'草稿箱'};
   document.getElementById('winTitle').innerHTML = 'Outlook Express &#8212; ' + titleMap[folder];
   
-  var countMap = {inbox:'收件箱: 8 封邮件', sent:'已发送: 1 封邮件', drafts:'草稿箱: 1 封邮件'};
+  var countMap = {inbox:'收件箱: 7 封邮件', sent:'已发送: 1 封邮件', drafts:'草稿箱: 1 封邮件'};
   document.getElementById('statusBar').innerHTML = '<span>' + (countMap[folder] || '') + '</span>';
   
   renderEmailList(folder);
